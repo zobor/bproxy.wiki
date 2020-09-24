@@ -8,7 +8,7 @@ const config = {
 config.rules = [{
   regx: 'http://qq.com/test',
   responseHeaders: {
-    "Access-Control-Allow-Origin": "http://webm3.dz11.com",
+    "Access-Control-Allow-Origin": "http://v.qq.com",
     "Access-Control-Allow-Credentials": "true",
   },
 }];
